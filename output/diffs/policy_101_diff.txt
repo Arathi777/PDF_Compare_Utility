@@ -1,0 +1,5 @@
+--- data/pdfs_2024/policy_101.pdf
++++ data/pdfs_2025/policy_101.pdf
+@@ -1 +1 @@
+-policy number: 101 insured name: john doe coverage: home and property insurance premium: $1,200 per year deductible: $500 includes flood coverage issued by safehome insurance co.
++policy number: 101 insured name: john doe coverage: home and property insurance premium: $1,350 per year deductible: $500 includes flood and earthquake coverage issued by safehome insurance co.

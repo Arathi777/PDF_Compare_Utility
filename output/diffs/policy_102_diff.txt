@@ -1,0 +1,5 @@
+--- data/pdfs_2024/policy_102.pdf
++++ data/pdfs_2025/policy_102.pdf
+@@ -1 +1 @@
+-policy number: 102 insured name: jane smith coverage: auto insurance - standard plan premium: $900 per year deductible: $250 coverage includes theft and fire damage issued by roadsure insurance
++policy number: 102 insured name: jane smith coverage: auto insurance - premium plan premium: $1,050 per year deductible: $250 coverage includes theft, fire, and roadside assistance issued by roadsure insurance
